@@ -1,0 +1,6 @@
+{
+  "name": "E-commerce Recommender System",
+  "description": "An interactive, visual demonstration of an e-commerce recommender system featuring collaborative filtering, matrix factorization, and content-based NLP, with dual-engine hybrid recommendations powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
